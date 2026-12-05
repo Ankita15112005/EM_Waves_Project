@@ -199,15 +199,6 @@ The numerical verification includes checking the calculated cross product, its m
 3. Matplotlib Documentation – https://matplotlib.org/stable/
 4. Python Documentation – https://docs.python.org/3/
 
-## 10. Acknowledgement
-
-We sincerely thank **Dr. Rinky Chopra** and **Dr. Saptrishi Ghosh** for their guidance and support throughout this project.
-
-We also acknowledge the resources and documentation that helped us implement the mathematical calculations and graphical visualizations.
-
----
-
-**Indian Institute of Technology Indore**  
 **Department of Electrical Engineering**
 
 - Savita Meena
