@@ -34,43 +34,72 @@ A Python-based graphical user interface (GUI) has been developed to provide inte
 
 ## 2. Mathematical Formulation
 
-Consider two vectors expressed in the spherical unit-vector basis:
+## 2. Mathematical Formulation
 
-\[
-\mathbf{A}=k_1\hat a_r+k_2\hat a_\theta+k_3\hat a_\phi
-\]
+Consider two vectors expressed in the spherical coordinate system:
 
-\[
-\mathbf{B}=k_4\hat a_r+k_5\hat a_\theta+k_6\hat a_\phi
-\]
+**Vector A:**
 
-Their cross product is:
+$$
+\mathbf{A}=k_1\hat{a}_r+k_2\hat{a}_\theta+k_3\hat{a}_\phi
+$$
 
-\[
+**Vector B:**
+
+$$
+\mathbf{B}=k_4\hat{a}_r+k_5\hat{a}_\theta+k_6\hat{a}_\phi
+$$
+
+The cross product of the two vectors is defined as:
+
+$$
 \mathbf{C}=\mathbf{A}\times\mathbf{B}
-\]
+$$
 
-The resulting spherical components are:
+Using the cross-product properties of the spherical unit vectors, the resultant vector is obtained as:
 
-\[
-C_r=k_2k_6-k_3k_5
-\]
+$$
+\mathbf{C}=C_r\hat{a}_r+C_\theta\hat{a}_\theta+C_\phi\hat{a}_\phi
+$$
 
-\[
-C_\theta=k_3k_4-k_1k_6
-\]
+where the spherical components are:
 
-\[
-C_\phi=k_1k_5-k_2k_4
-\]
+$$
+\boxed{C_r=k_2k_6-k_3k_5}
+$$
 
-The magnitude of the resultant vector is:
+$$
+\boxed{C_\theta=k_3k_4-k_1k_6}
+$$
 
-\[
-|\mathbf C|=\sqrt{C_r^2+C_\theta^2+C_\phi^2}
-\]
+$$
+\boxed{C_\phi=k_1k_5-k_2k_4}
+$$
 
-The resultant vector is perpendicular to both input vectors.
+### Magnitude of the Resultant Vector
+
+The magnitude of the cross-product vector is calculated as:
+
+$$
+\boxed{
+|\mathbf{C}|=
+\sqrt{C_r^2+C_\theta^2+C_\phi^2}
+}
+$$
+
+### Orthogonality Property
+
+The cross product of two vectors is perpendicular to both the original vectors. Therefore, the following conditions hold:
+
+$$
+\boxed{\mathbf{A}\cdot\mathbf{C}=0}
+$$
+
+$$
+\boxed{\mathbf{B}\cdot\mathbf{C}=0}
+$$
+
+These properties are also used to verify the correctness of the numerical calculations in the project.
 
 ## 3. Project Objectives
 
