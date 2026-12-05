@@ -89,9 +89,14 @@ def spherical_to_cartesian(Vr, Vtheta, Vphi, theta_deg, phi_deg):
     return np.array([Vx, Vy, Vz])
 
 
-# Temporary visualization orientation
-theta_deg = 45
-phi_deg = 45
+# --------------------------------------------------
+# INPUT SPHERICAL ORIENTATION ANGLES
+# --------------------------------------------------
+
+print("\nEnter spherical orientation angles:")
+
+theta_deg = float(input("Enter theta (degrees): "))
+phi_deg = float(input("Enter phi (degrees): "))
 
 A_cart = spherical_to_cartesian(
     k1, k2, k3, theta_deg, phi_deg
